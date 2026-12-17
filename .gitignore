@@ -1,0 +1,31 @@
+# Secrets & credentials
+.env
+*.pem
+*.key
+.ssh/
+.gnupg/
+*token*
+*secret*
+*credentials*
+
+# Caches, logs & runtime files
+*.log
+*.cache
+.cache/
+__pycache__/
+*.tmp
+*.swp
+*~
+.DS_Store
+
+# Browser & app profiles
+.config/mozilla/
+.config/firefox/
+.config/chromium/
+.config/google-chrome/
+.config/Code/
+.config/discord/
+
+# XFCE temporary/runtime data
+.config/xfce4/desktop/icons.screen*.rc
+.config/xfce4/xfconf/xfce-perchannel-xml/*.bak
