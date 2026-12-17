@@ -1,0 +1,6 @@
+/audio/volume             50
+/folders/last-used-media  /home/shreeganesh/Downloads/Undress Rehearsal (Hardtekk - Extreme Slowed)/Android/media/com.whatsapp/WhatsApp/Media/WhatsApp Voice Notes/202640
+/parole/plugins           parole-mpris2.so
+/subtitles/font           Sans Bold 20
+/video/videosink          autoimagesink
+/window/maximized         false

@@ -1,0 +1,18 @@
+/autobrowse/enabled          true
+/autoburn/audio-cd-command   xfburn -a
+/autoburn/data-cd-command    xfburn -d
+/autoburn/enabled            false
+/autoipod/enabled            false
+/autokeyboard/enabled        false
+/automount-drives/enabled    true
+/automount-media/enabled     true
+/automouse/enabled           false
+/autoopen/enabled            false
+/autophoto/enabled           false
+/autoplay-audio-cds/command  parole --device=%d
+/autoplay-audio-cds/enabled  true
+/autoplay-video-cds/command  parole --device=%d
+/autoplay-video-cds/enabled  true
+/autoprinter/enabled         false
+/autorun/enabled             false
+/autotablet/enabled          false

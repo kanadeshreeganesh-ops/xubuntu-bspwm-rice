@@ -1,0 +1,15 @@
+/backdrop/screen0/monitoreDP-1/workspace0/backdrop-cycle-enable  true
+/backdrop/screen0/monitoreDP-1/workspace0/backdrop-cycle-timer   2
+/backdrop/screen0/monitoreDP-1/workspace0/image-style            5
+/backdrop/screen0/monitoreDP-1/workspace0/last-image             /home/shreeganesh/Videos/wallpapers/9pzfvfavjgn71.png
+/desktop-icons/file-icons/show-filesystem                        false
+/desktop-icons/file-icons/show-home                              true
+/desktop-icons/file-icons/show-removable                         false
+/desktop-icons/file-icons/show-trash                             true
+/desktop-icons/icon-size                                         48
+/desktop-icons/style                                             2
+/desktop-icons/tooltip-size                                      64.000000
+/desktop-menu/show                                               false
+/last-settings-migration-version                                 1
+/last/window-height                                              616
+/last/window-width                                               611

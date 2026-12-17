@@ -1,0 +1,8 @@
+/DELL087800_06CB7E7E_Touchpad/Acceleration                                      5.000000
+/DELL087800_06CB7E7E_Touchpad/Properties/libinput_Accel_Profile_Enabled         [1,0,0]
+/DELL087800_06CB7E7E_Touchpad/Properties/libinput_Click_Method_Enabled          [1,0]
+/DELL087800_06CB7E7E_Touchpad/Properties/libinput_Disable_While_Typing_Enabled  1
+/DELL087800_06CB7E7E_Touchpad/Properties/libinput_Tapping_Enabled               1
+/DELL087800_06CB7E7E_Touchpad/ReverseScrolling                                  true
+/DELL087800_06CB7E7E_Touchpad/RightHanded                                       true
+/DELL087800_06CB7E7E_Touchpad/Threshold                                         1

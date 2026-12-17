@@ -1,0 +1,33 @@
+/Gdk/WindowScalingFactor        1
+/Gtk/ButtonImages               true
+/Gtk/CanChangeAccels            false
+/Gtk/ColorPalette               black:white:gray50:red:purple:blue:light blue:green:yellow:orange:lavender:brown:goldenrod4:dodger blue:pink:light green:gray10:gray30:gray75:gray90
+/Gtk/CursorThemeName            DMZ-White
+/Gtk/CursorThemeSize            24
+/Gtk/DecorationLayout           icon,menu:minimize,maximize,close
+/Gtk/DialogsUseHeader           false
+/Gtk/FontName                   Noto Sans 9
+/Gtk/IconSizes                  gtk-button=16,16
+/Gtk/KeyThemeName               
+/Gtk/MenuBarAccel               F10
+/Gtk/MenuImages                 true
+/Gtk/MonospaceFontName          Monospace 10
+/Gtk/TitlebarMiddleClick        lower
+/Net/CursorBlink                true
+/Net/CursorBlinkTime            1200
+/Net/DndDragThreshold           8
+/Net/DoubleClickDistance        5
+/Net/DoubleClickTime            400
+/Net/EnableEventSounds          false
+/Net/EnableInputFeedbackSounds  false
+/Net/FallbackIconTheme          gnome
+/Net/IconThemeName              elementary-xfce
+/Net/SoundThemeName             default
+/Net/ThemeName                  Greybird
+/Xfce/SyncThemes                true
+/Xft/Antialias                  1
+/Xft/DPI                        96
+/Xft/Hinting                    1
+/Xft/HintStyle                  hintslight
+/Xft/Lcdfilter                  lcddefault
+/Xft/RGBA                       rgb

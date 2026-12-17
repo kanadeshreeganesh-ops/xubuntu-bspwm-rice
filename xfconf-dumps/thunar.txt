@@ -1,0 +1,16 @@
+/last-icon-view-zoom-level   THUNAR_ZOOM_LEVEL_200_PERCENT
+/last-location-bar           ThunarLocationButtons
+/last-separator-position     170
+/last-view                   ThunarIconView
+/last-window-height          735
+/last-window-maximized       true
+/last-window-width           640
+/misc-change-window-icon     false
+/misc-full-path-in-title     true
+/misc-middle-click-in-tab    true
+/misc-single-click           true
+/misc-single-click-timeout   1000
+/misc-thumbnail-draw-frames  true
+/misc-thumbnail-mode         THUNAR_THUMBNAIL_MODE_ALWAYS
+/misc-volume-management      true
+/shortcuts-icon-size         THUNAR_ICON_SIZE_SMALLEST
