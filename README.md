@@ -11,7 +11,11 @@ Lightweight **bspwm** + **XFCE** dotfiles tuned for low RAM usage and battery li
 
 </div>
 
----
+## Screenshots
+
+| Clean Desktop | Screenshot 2 | Screenshot 3 |
+| :---: | :---: | :---: |
+| ![Desktop](screenshots/desktop.png) | ![Screenshot 2](screenshots/Screenshot_2026-.png) | ![Screenshot 3](screenshots/Screenshot_2026-12-17_20-14-29.png) |---
 
 ## System Info
 
